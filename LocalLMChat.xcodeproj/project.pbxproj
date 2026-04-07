@@ -1,0 +1,586 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A48482D7EA6D781A916A979 /* LocalModelIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74531705A93F5ECE9671E8B1 /* LocalModelIntegrationTests.swift */; };
+		23E4150ECB6A4602D955AB84 /* LocalLMChatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C639CD77F39E6370A2B26FB /* LocalLMChatApp.swift */; };
+		279D7011F0241A5D487DB90B /* LocalLLMModelDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = 7F826F1627539AD35887DC62 /* LocalLLMModelDownloader */; };
+		5311A0261B861CA73AC8864E /* LocalLLMKit in Frameworks */ = {isa = PBXBuildFile; productRef = E5F1C17EA7B4194305CB8116 /* LocalLLMKit */; };
+		9CFDDD6F8D6D9B8F2D6A5352 /* ChatWindowModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 154126184F5A2D9CE2FB9527 /* ChatWindowModel.swift */; };
+		B24B1681405B3081F26FE822 /* LocalLMChatUI in Frameworks */ = {isa = PBXBuildFile; productRef = C19250147474ADF8F48EDD10 /* LocalLMChatUI */; };
+		C84059CFBF81F69B7A0416E1 /* ModelTestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0916EF773D760E1827D6C785 /* ModelTestSupport.swift */; };
+		E5292866EE171DBB214F5583 /* ChatWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD05E9995F23E62E2696C0D /* ChatWindow.swift */; };
+		F914D47BCCAA79132A5ACBD2 /* LocalLLMKit in Frameworks */ = {isa = PBXBuildFile; productRef = F575E677F3AE541693685318 /* LocalLLMKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2655458AE1D8D87B32CAEE3F /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3EACEDD4B3E91BFE5C69A6E7 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0316C2457480CB91F6982243 /* LocalLMChatUI */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LocalLMChatUI; path = Packages/LocalLMChatUI; sourceTree = "<group>"; };
+		03A863C4E130E49EDD966535 /* MLXLMTokenizersLocal */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MLXLMTokenizersLocal; path = Packages/MLXLMTokenizersLocal; sourceTree = "<group>"; };
+		0916EF773D760E1827D6C785 /* ModelTestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelTestSupport.swift; sourceTree = "<group>"; };
+		154126184F5A2D9CE2FB9527 /* ChatWindowModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatWindowModel.swift; sourceTree = "<group>"; };
+		27683F12B9BA047E735E6AB9 /* swift-tokenizers */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "swift-tokenizers"; path = "Packages/swift-tokenizers"; sourceTree = "<group>"; };
+		5CBA623AE89E099F1315BE79 /* LocalLMChatTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "LocalLMChatTests-Info.plist"; sourceTree = "<group>"; };
+		61F604828CC71796CFE9A03B /* LocalLMChat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalLMChat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		63E6934AFA5DA17098481605 /* LocalLMChat-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "LocalLMChat-Info.plist"; sourceTree = "<group>"; };
+		74531705A93F5ECE9671E8B1 /* LocalModelIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalModelIntegrationTests.swift; sourceTree = "<group>"; };
+		9C639CD77F39E6370A2B26FB /* LocalLMChatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalLMChatApp.swift; sourceTree = "<group>"; };
+		CC5D3AAEC0C8F31671B55B20 /* LocalLLMModelDownloader */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LocalLLMModelDownloader; path = Packages/LocalLLMModelDownloader; sourceTree = "<group>"; };
+		CF693A739656348259178F4B /* LocalLMChatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LocalLMChatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E9778FEB58B70F6C1684DE2C /* LocalLLMKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LocalLLMKit; path = Packages/LocalLLMKit; sourceTree = "<group>"; };
+		FAD05E9995F23E62E2696C0D /* ChatWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatWindow.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		56DE5B1F48473DABB57C06A0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5311A0261B861CA73AC8864E /* LocalLLMKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30DF91DA4CD588DA833AFF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F914D47BCCAA79132A5ACBD2 /* LocalLLMKit in Frameworks */,
+				279D7011F0241A5D487DB90B /* LocalLLMModelDownloader in Frameworks */,
+				B24B1681405B3081F26FE822 /* LocalLMChatUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B5A4035C47872116952EB2F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				74531705A93F5ECE9671E8B1 /* LocalModelIntegrationTests.swift */,
+				0916EF773D760E1827D6C785 /* ModelTestSupport.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		2A435C52FEF8D1B64C9913A2 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				FAD05E9995F23E62E2696C0D /* ChatWindow.swift */,
+				154126184F5A2D9CE2FB9527 /* ChatWindowModel.swift */,
+				9C639CD77F39E6370A2B26FB /* LocalLMChatApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		3DBED47D04085D5AC1B26BD9 /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				63E6934AFA5DA17098481605 /* LocalLMChat-Info.plist */,
+				5CBA623AE89E099F1315BE79 /* LocalLMChatTests-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		65E6EA55D6AA61311D178A04 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				3DBED47D04085D5AC1B26BD9 /* InfoPlists */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		665696D3532AF003176A696D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				61F604828CC71796CFE9A03B /* LocalLMChat.app */,
+				CF693A739656348259178F4B /* LocalLMChatTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8FB24F42192B79204FBBB364 = {
+			isa = PBXGroup;
+			children = (
+				665696D3532AF003176A696D /* Products */,
+				A5BFFE99E32EFD252C4ED7F4 /* Project */,
+				A2FF3192599C1CCEEDCBBA22 /* Packages */,
+			);
+			sourceTree = "<group>";
+		};
+		A2FF3192599C1CCEEDCBBA22 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E9778FEB58B70F6C1684DE2C /* LocalLLMKit */,
+				CC5D3AAEC0C8F31671B55B20 /* LocalLLMModelDownloader */,
+				0316C2457480CB91F6982243 /* LocalLMChatUI */,
+				03A863C4E130E49EDD966535 /* MLXLMTokenizersLocal */,
+				27683F12B9BA047E735E6AB9 /* swift-tokenizers */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		A5BFFE99E32EFD252C4ED7F4 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				C30E9C80A517D51CA8046AAD /* App */,
+				65E6EA55D6AA61311D178A04 /* Derived */,
+				0B5A4035C47872116952EB2F /* Tests */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		C30E9C80A517D51CA8046AAD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2A435C52FEF8D1B64C9913A2 /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5001A75AACDAC8829E270E57 /* LocalLMChat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC240897BABAE98BBC9FBB2D /* Build configuration list for PBXNativeTarget "LocalLMChat" */;
+			buildPhases = (
+				1E056B2BCD6D2CC650EB6751 /* Sources */,
+				14970E28C318D9A3714E9441 /* Resources */,
+				A30DF91DA4CD588DA833AFF9 /* Frameworks */,
+				2655458AE1D8D87B32CAEE3F /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalLMChat;
+			packageProductDependencies = (
+				F575E677F3AE541693685318 /* LocalLLMKit */,
+				7F826F1627539AD35887DC62 /* LocalLLMModelDownloader */,
+				C19250147474ADF8F48EDD10 /* LocalLMChatUI */,
+			);
+			productName = LocalLMChat;
+			productReference = 61F604828CC71796CFE9A03B /* LocalLMChat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CF59D9C125EA751251E6FCF4 /* LocalLMChatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F9F71836A56E5544E6B6051 /* Build configuration list for PBXNativeTarget "LocalLMChatTests" */;
+			buildPhases = (
+				0D13F221AD088EC74549BB87 /* Sources */,
+				9D3E44ABE665640C50316E81 /* Resources */,
+				56DE5B1F48473DABB57C06A0 /* Frameworks */,
+				3EACEDD4B3E91BFE5C69A6E7 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalLMChatTests;
+			packageProductDependencies = (
+				E5F1C17EA7B4194305CB8116 /* LocalLLMKit */,
+			);
+			productName = LocalLMChatTests;
+			productReference = CF693A739656348259178F4B /* LocalLMChatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FDDD321C853340C86163A030 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				ORGANIZATIONNAME = LocalLMChat;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = BC77C63EF1AB70351C0CA7CF /* Build configuration list for PBXProject "LocalLMChat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8FB24F42192B79204FBBB364;
+			packageReferences = (
+				F74BE2D1B65E1CC709F7FA58 /* XCLocalSwiftPackageReference "Packages/LocalLLMKit" */,
+				638342D82702DFB983244084 /* XCLocalSwiftPackageReference "Packages/LocalLLMModelDownloader" */,
+				E07A88AFF35CD77A1A2B9E37 /* XCLocalSwiftPackageReference "Packages/LocalLMChatUI" */,
+				4DF307B7688E2D6FEEC691DC /* XCLocalSwiftPackageReference "Packages/MLXLMTokenizersLocal" */,
+				343261AC4E55068D717C0D4D /* XCLocalSwiftPackageReference "Packages/swift-tokenizers" */,
+			);
+			productRefGroup = 665696D3532AF003176A696D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5001A75AACDAC8829E270E57 /* LocalLMChat */,
+				CF59D9C125EA751251E6FCF4 /* LocalLMChatTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		14970E28C318D9A3714E9441 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D3E44ABE665640C50316E81 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0D13F221AD088EC74549BB87 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A48482D7EA6D781A916A979 /* LocalModelIntegrationTests.swift in Sources */,
+				C84059CFBF81F69B7A0416E1 /* ModelTestSupport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E056B2BCD6D2CC650EB6751 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5292866EE171DBB214F5583 /* ChatWindow.swift in Sources */,
+				9CFDDD6F8D6D9B8F2D6A5352 /* ChatWindowModel.swift in Sources */,
+				23E4150ECB6A4602D955AB84 /* LocalLMChatApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1C10A37BF2603100D1B98224 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		64A47742B4AE78E194411621 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6ECB8E2DC9F24514471E10D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				INFOPLIST_FILE = "Derived/InfoPlists/LocalLMChatTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LocalLMChatTests;
+				PRODUCT_NAME = LocalLMChatTests;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		73BC0F3C80C13C7D0C016F29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/LocalLMChat-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LocalLMChat;
+				PRODUCT_NAME = LocalLMChat;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A815B278F51100B94422517D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				INFOPLIST_FILE = "Derived/InfoPlists/LocalLMChatTests-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LocalLMChatTests;
+				PRODUCT_NAME = LocalLMChatTests;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		CBE02C2E3E6B43A7C631A591 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/LocalLMChat-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LocalLMChat;
+				PRODUCT_NAME = LocalLMChat;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8F9F71836A56E5544E6B6051 /* Build configuration list for PBXNativeTarget "LocalLMChatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6ECB8E2DC9F24514471E10D2 /* Debug */,
+				A815B278F51100B94422517D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC240897BABAE98BBC9FBB2D /* Build configuration list for PBXNativeTarget "LocalLMChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CBE02C2E3E6B43A7C631A591 /* Debug */,
+				73BC0F3C80C13C7D0C016F29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC77C63EF1AB70351C0CA7CF /* Build configuration list for PBXProject "LocalLMChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64A47742B4AE78E194411621 /* Debug */,
+				1C10A37BF2603100D1B98224 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		343261AC4E55068D717C0D4D /* XCLocalSwiftPackageReference "Packages/swift-tokenizers" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "Packages/swift-tokenizers";
+		};
+		4DF307B7688E2D6FEEC691DC /* XCLocalSwiftPackageReference "Packages/MLXLMTokenizersLocal" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/MLXLMTokenizersLocal;
+		};
+		638342D82702DFB983244084 /* XCLocalSwiftPackageReference "Packages/LocalLLMModelDownloader" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LocalLLMModelDownloader;
+		};
+		E07A88AFF35CD77A1A2B9E37 /* XCLocalSwiftPackageReference "Packages/LocalLMChatUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LocalLMChatUI;
+		};
+		F74BE2D1B65E1CC709F7FA58 /* XCLocalSwiftPackageReference "Packages/LocalLLMKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LocalLLMKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7F826F1627539AD35887DC62 /* LocalLLMModelDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LocalLLMModelDownloader;
+		};
+		C19250147474ADF8F48EDD10 /* LocalLMChatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LocalLMChatUI;
+		};
+		E5F1C17EA7B4194305CB8116 /* LocalLLMKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LocalLLMKit;
+		};
+		F575E677F3AE541693685318 /* LocalLLMKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LocalLLMKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FDDD321C853340C86163A030 /* Project object */;
+}

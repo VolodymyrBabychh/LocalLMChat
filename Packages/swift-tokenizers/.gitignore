@@ -1,0 +1,21 @@
+**/.DS_Store
+**/.build
+/.swiftpm
+Package.resolved
+/Packages
+/*.xcodeproj
+xcuserdata/
+DerivedData/
+.swiftpm/config/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+.idea
+.index-build
+*.out
+__pycache__/
+*.pyc
+
+# Generated Rust backend artifacts
+/Binaries/
+/Artifacts/
+/rust/**/target/
