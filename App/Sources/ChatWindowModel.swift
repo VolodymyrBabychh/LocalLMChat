@@ -227,25 +227,19 @@ final class ChatWindowModel {
         responseTask = Task {
             do {
                 try await client.warmUp()
-                //await MainActor.run {
-                    self.loadedConfiguration = configuration
-                    self.isLoadingModel = false
-                    self.responseTask = nil
-                    self.status = "\(activeModel.title) is ready."
-                //}
+                self.loadedConfiguration = configuration
+                self.isLoadingModel = false
+                self.responseTask = nil
+                self.status = "\(activeModel.title) is ready."
             } catch is CancellationError {
-                //await MainActor.run {
-                    self.isLoadingModel = false
-                    self.responseTask = nil
-                    self.status = "Model loading cancelled."
-                //}
+                self.isLoadingModel = false
+                self.responseTask = nil
+                self.status = "Model loading cancelled."
             } catch {
-                //await MainActor.run {
-                    self.isLoadingModel = false
-                    self.responseTask = nil
-                    self.errorMessage = error.localizedDescription
-                    self.status = "Model loading failed."
-                //}
+                self.isLoadingModel = false
+                self.responseTask = nil
+                self.errorMessage = error.localizedDescription
+                self.status = "Model loading failed."
             }
         }
     }
@@ -291,39 +285,31 @@ final class ChatWindowModel {
                     generationOptions: generationOptions(for: activeModel.id)
                 )
                 for try await chunk in stream {
-                    //await MainActor.run {
-                        self.appendAssistantChunk(chunk, to: assistantMessageID, in: conversation.id)
-                    //}
+                    self.appendAssistantChunk(chunk, to: assistantMessageID, in: conversation.id)
                 }
                 
-                //await MainActor.run {
-                    self.loadedConfiguration = configuration
-                    self.isResponding = false
-                    self.responseTask = nil
-                    self.status = "Response complete."
-                //}
+                self.loadedConfiguration = configuration
+                self.isResponding = false
+                self.responseTask = nil
+                self.status = "Response complete."
             } catch is CancellationError {
-                //await MainActor.run {
-                    self.isResponding = false
-                    self.responseTask = nil
-                    self.removeAssistantMessageIfEmpty(
-                        conversationID: conversation.id,
-                        messageID: assistantMessageID
-                    )
-                    self.status = "Generation cancelled."
-                //}
+                self.isResponding = false
+                self.responseTask = nil
+                self.removeAssistantMessageIfEmpty(
+                    conversationID: conversation.id,
+                    messageID: assistantMessageID
+                )
+                self.status = "Generation cancelled."
             } catch {
-                //await MainActor.run {
-                    self.isResponding = false
-                    self.responseTask = nil
-                    self.errorMessage = error.localizedDescription
-                    self.status = "Generation failed."
-                    self.replaceAssistantMessageIfNeeded(
-                        conversationID: conversation.id,
-                        messageID: assistantMessageID,
-                        fallbackText: "Unable to generate a response."
-                    )
-                //}
+                self.isResponding = false
+                self.responseTask = nil
+                self.errorMessage = error.localizedDescription
+                self.status = "Generation failed."
+                self.replaceAssistantMessageIfNeeded(
+                    conversationID: conversation.id,
+                    messageID: assistantMessageID,
+                    fallbackText: "Unable to generate a response."
+                )
             }
         }
     }
@@ -391,19 +377,19 @@ final class ChatWindowModel {
             downloadModel(modelID)
         }
     }
-
+    
     func deleteModel(_ rawModelID: String) {
         guard let modelID = LocalModelID(rawValue: rawModelID) else { return }
         guard isModelDownloaded(modelID) else { return }
         guard downloadingModelID != modelID else { return }
         guard !isBusy else { return }
-
+        
         let descriptor = LocalModelCatalog.descriptor(for: modelID)
         let deletingActiveModel = modelID == activeModelDescriptor.id
         let currentClient = deletingActiveModel ? client : nil
-
+        
         errorMessage = nil
-
+        
         if deletingActiveModel {
             responseTask?.cancel()
             responseTask = nil
@@ -414,27 +400,23 @@ final class ChatWindowModel {
             clientConfiguration = nil
             configuration = Self.configuration(for: modelID)
         }
-
+        
         status = "Deleting \(descriptor.title)..."
-
+        
         Task {
             do {
                 if deletingActiveModel {
                     await currentClient?.unload()
                 }
-
+                
                 try await modelDownloader.delete(modelID)
-
-                //await MainActor.run {
-                    self.downloadProgress = nil
-                    self.downloadingModelID = nil
-                    self.status = "Deleted \(descriptor.title). Download it again when ready."
-                //}
+                
+                self.downloadProgress = nil
+                self.downloadingModelID = nil
+                self.status = "Deleted \(descriptor.title). Download it again when ready."
             } catch {
-                //await MainActor.run {
-                    self.errorMessage = error.localizedDescription
-                    self.status = "Model delete failed."
-                //}
+                self.errorMessage = error.localizedDescription
+                self.status = "Model delete failed."
             }
         }
     }
@@ -546,37 +528,28 @@ final class ChatWindowModel {
             do {
                 let stream = await modelDownloader.download(modelID)
                 for try await progress in stream {
-                    //await MainActor.run {
-                        self.downloadProgress = progress
-                        self.status = self.downloadStatusText(
-                            for: descriptor,
-                            progress: progress,
-                            launchMode: launchMode
-                        )
-                    //}
+                    self.downloadProgress = progress
+                    self.status = self.downloadStatusText(
+                        for: descriptor,
+                        progress: progress,
+                        launchMode: launchMode
+                    )
                 }
-                
-                //await MainActor.run {
-                    self.downloadingModelID = nil
-                    self.downloadProgress = nil
-                    self.downloadTask = nil
-                    self.applyModelSelection(modelID, warmUpIfNeeded: true)
-                //}
+                self.downloadingModelID = nil
+                self.downloadProgress = nil
+                self.downloadTask = nil
+                self.applyModelSelection(modelID, warmUpIfNeeded: true)
             } catch is CancellationError {
-                //await MainActor.run {
-                    self.downloadingModelID = nil
-                    self.downloadProgress = nil
-                    self.downloadTask = nil
-                    self.status = "Model download cancelled."
-                //}
+                self.downloadingModelID = nil
+                self.downloadProgress = nil
+                self.downloadTask = nil
+                self.status = "Model download cancelled."
             } catch {
-                //await MainActor.run {
-                    self.downloadingModelID = nil
-                    self.downloadProgress = nil
-                    self.downloadTask = nil
-                    self.errorMessage = error.localizedDescription
-                    self.status = "Model download failed."
-                //}
+                self.downloadingModelID = nil
+                self.downloadProgress = nil
+                self.downloadTask = nil
+                self.errorMessage = error.localizedDescription
+                self.status = "Model download failed."
             }
         }
     }
